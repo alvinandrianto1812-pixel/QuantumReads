@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="350dp"
+    android:layout_height="495dp"
+    android:orientation="vertical"
+    android:background="@color/darkprimary"
+    android:padding="5dp"
+    android:layout_gravity="center">
+
+    <TextView
+        android:id="@+id/close"
+        android:layout_width="29dp"
+        android:layout_height="30dp"
+        android:layout_gravity="end"
+        android:background="@drawable/bekgronbulet"
+        android:gravity="center"
+        android:text="X"
+        android:textColor="@color/grey"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" >
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="0dp"
+            android:src="@drawable/login_buku" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quantum Reads"
+            android:textStyle="bold"
+            android:textColor="@color/grey"
+            android:textSize="25dp"
+            android:fontFamily="@font/librebaskervilleitalic"
+            android:layout_gravity="center"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"
+            android:paddingLeft="13dp"/>
+
+    </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" 
+            android:text="Informasi" 
+            android:textStyle="bold"
+            android:fontFamily="@font/librebaskervilleregular"
+            android:textColor="@color/grey"
+            android:textSize="20dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Setiap member harus memiliki akun untuk dapat mengakses aplikasi perpustakaan online"
+            android:textStyle="bold"
+            android:fontFamily="@font/comfortaaregular"
+            android:textColor="@color/grey"
+            android:textSize="11dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="3dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="6dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Akun member harus diisi dengan informasi yang valid, seperti nama, alamat email, dan nomor telepon"
+            android:textStyle="bold"
+            android:fontFamily="@font/comfortaaregular"
+            android:textColor="@color/grey"
+            android:textSize="11dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="3dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="7dp"
+        android:layout_marginBottom="2dp"
+        android:layout_marginRight="6dp"
+        android:fontFamily="@font/comfortaaregular"
+        android:padding="3dp"
+        android:text="3. Akun member harus dijaga kerahasiaannya"
+        android:textColor="@color/grey"
+        android:textSize="11dp"
+        android:textStyle="bold" />
+
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. Member dapat meminjam buku dari perpustakaan online untuk jangka waktu tertentu"
+            android:textStyle="bold"
+            android:fontFamily="@font/comfortaaregular"
+            android:textColor="@color/grey"
+            android:textSize="11dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="3dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="6dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5. Member dapat meminjam buku dari perpustakaan online untuk jangka waktu tertentu"
+            android:textStyle="bold"
+            android:fontFamily="@font/comfortaaregular"
+            android:textColor="@color/grey"
+            android:textSize="11dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="3dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6. Pengguna yang terlambat mengembalikan buku akan dikenakan denda"
+            android:textStyle="bold"
+            android:fontFamily="@font/comfortaaregular"
+            android:textColor="@color/grey"
+            android:textSize="11dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="3dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7. Pengguna tidak boleh menggunakan aplikasi perpustakaan online untuk tujuan yang tidak sesuai dengan ketentuan yang berlaku"
+            android:textStyle="bold"
+            android:fontFamily="@font/comfortaaregular"
+            android:textColor="@color/grey"
+            android:textSize="11dp"
+            android:layout_gravity="center_horizontal"
+            android:padding="3dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="6dp" />
+
+</LinearLayout>
